@@ -1,0 +1,33 @@
+:root {
+  --bg: #16181d;
+  --panel: #1f2229;
+  --panel-raised: #2a2e37;
+  --text: #f1f2f4;
+  --text-dim: #a2b7fa;
+  --accent-op: #3de0de;
+  --accent-op-text: #16181d;
+  --accent-fn: #3a5ba8;
+  --accent-error: #ff6b6b;
+  color-scheme: dark;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+button {
+  font-family: inherit;
+}
